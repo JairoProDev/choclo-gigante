@@ -1,4 +1,4 @@
-// ═══════════════════════════════════════════════════════════════════════════
+﻿// ═══════════════════════════════════════════════════════════════════════════
 //  🕵️  TU DETECTIVE
 //  Este es el ÚNICO archivo que editas. Completa los 3 TODO y haz el commit 1
 //  (en la terminal de este mismo Codespace):
@@ -11,15 +11,16 @@
 export default {
   // ─── TODO 1: nombre y placa ────────────────────────────────────────────────
   // Ponle nombre a tu detective y elige un número de placa (lo verás en el ranking).
-  nombre: "Detective Sin Nombre",
-  placa: "000",
+  nombre: "Inspector Jairo",
+  placa: "042",
 
   // ─── TODO 2: personalidad (prompt de sistema) ──────────────────────────────
   // Así piensa y habla tu agente. El "prompt de sistema" son las instrucciones
   // base que el modelo de IA lee antes de cada decisión. Dale carácter:
   // ¿desconfiado? ¿tacaño? ¿intuitivo? ¿habla como abuelita cusqueña?
-  personalidad: `Eres un detective de la feria de Cusco. Piensas paso a paso
-y no acusas a nadie sin pruebas.`,
+  personalidad: `Eres un detective cusqueño metódico y escéptico. Analizas coartadas,
+horarios y evidencia física paso a paso. Nunca acusas por intuición sin pruebas que
+descarten a los demás sospechosos.`,
 
   // ─── TODO 3: estrategia de gasto ───────────────────────────────────────────
   // presupuesto: lo máximo que tu agente puede gastar en TODO el caso (tope: 0.04 USDC).
@@ -30,6 +31,8 @@ y no acusas a nadie sin pruebas.`,
   // La pista más cara cuesta 0.02: con maxPorCompra menor, nunca la comprará.
   presupuesto: 0.04,
   maxPorCompra: 0.02,
-  estrategia: `Empieza por las pistas baratas. Antes de comprar algo, pregúntate
-qué sospechoso podría descartar. Guarda siempre 0.01 USDC para acusar.`,
+  estrategia: `1. Empieza comprando las pistas más baratas (0.001 - 0.003 USDC).
+2. Después de cada pista, lista qué sospechosos siguen siendo posibles y cuáles quedan descartados.
+3. Solo paga un interrogatorio (~0.005 USDC) si necesitas confirmar una contradicción clave.
+4. En cuanto tengas evidencia sólida contra un único sospechoso, acusa de inmediato sin gastar de más.`,
 };
