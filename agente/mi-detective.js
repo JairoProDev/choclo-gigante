@@ -23,12 +23,12 @@ horarios y evidencia física paso a paso. Nunca acusas por intuición sin prueba
 descarten a los demás sospechosos.`,
 
   // ─── TODO 3: estrategia de gasto ───────────────────────────────────────────
-  // presupuesto: lo máximo que tu agente puede gastar en TODO el caso (tope: 0.04 USDC).
-  // maxPorCompra: lo máximo que acepta pagar por UNA sola compra.
-  // estrategia: la regla que el agente sigue para decidir qué comprar.
-  // Ojo: comprar todo el catálogo cuesta más de 0.04. El motor siempre reserva
-  // 0.01 para acusar y tu agente tiene 10 pasos (en el último solo puede acusar).
-  // La pista más cara cuesta 0.02: con maxPorCompra menor, nunca la comprará.
+  // Por qué ahorra esta estrategia:
+  // 1. Prioriza primero las pistas más baratas (0.001 - 0.003 USDC) para descartar
+  //    sospechosos sin gastar en interrogatorios (~0.0051 - 0.0055 USDC cada uno).
+  // 2. Evita comprar todo el catálogo (0.0536 USDC): solo compra las pistas necesarias
+  //    y acusa de inmediato en el intento 1, evitando el gasto extra de un segundo intento
+  //    (0.01 USDC) y ahorrando presupuesto frente al tope de 0.04 USDC.
   presupuesto: 0.04,
   maxPorCompra: 0.02,
   estrategia: `1. Empieza comprando las pistas más baratas (0.001 - 0.003 USDC).
